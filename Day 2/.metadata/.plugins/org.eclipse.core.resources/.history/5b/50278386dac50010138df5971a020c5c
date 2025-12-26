@@ -1,0 +1,11 @@
+package com.demo.service;
+
+public class EmployeeSeviceImpl implements EmployeeService {
+
+	@Override
+	public boolean addNewProduct() {
+		
+		return false;
+	}
+
+}

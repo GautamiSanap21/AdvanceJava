@@ -1,0 +1,6 @@
+INDEX VERSION 1.4+C:\Users\IET\Desktop\250845920024\Adv JAVA\Day 6\.metadata\.plugins\org.eclipse.wst.jsdt.core\indexes
+4001413284.index
+3124097756.index
+3591594144.index
+2310419980.index
+3555284181.index

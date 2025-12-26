@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<hibernate-mapping>
+<class name="com.demo.beans.Product">
+<id></id>
+</class>
+
+</hibernate-mapping>

@@ -1,0 +1,57 @@
+package com.demo.beans;
+
+import javax.persistence.Entity;
+import javax.persistence.GeneratedValue;
+import javax.persistence.Id;
+import javax.persistence.Table;
+
+@Entity
+@Table
+public class Address {
+	@Id
+	@GeneratedValue
+	private int AId;
+	private String Pincode;
+	private String City;
+
+
+	public int getAId() {
+		return AId;
+	}
+
+	public void setAId(int aId) {
+		AId = aId;
+	}
+
+	public String getPincode() {
+		return Pincode;
+	}
+
+	public void setPincode(String pincode) {
+		Pincode = pincode;
+	}
+
+	public String getCity() {
+		return City;
+	}
+
+	public void setCity(String city) {
+		City = city;
+	}
+
+	public Address() {
+		super();
+	}
+
+	public Address(int aId, String pincode, String city) {
+		super();
+		AId = aId;
+		Pincode = pincode;
+		City = city;
+	}
+
+	@Override
+	public String toString() {
+		return "Address [AId=" + AId + ", Pincode=" + Pincode + ", City=" + City + "]";
+	}
+}

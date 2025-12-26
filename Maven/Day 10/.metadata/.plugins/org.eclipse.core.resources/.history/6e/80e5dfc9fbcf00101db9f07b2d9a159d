@@ -1,0 +1,10 @@
+package com.demo.service;
+
+public class ProjectServiceImpl implements ProjectService{
+
+	public void addNewProject() {
+		// TODO Auto-generated method stub
+		
+	}
+
+}

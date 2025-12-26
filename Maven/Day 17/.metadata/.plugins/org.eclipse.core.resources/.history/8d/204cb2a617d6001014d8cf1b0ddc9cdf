@@ -1,0 +1,5 @@
+package com.demo.SpringbootMVCProductCrud.beans;
+
+public class Product {
+
+}

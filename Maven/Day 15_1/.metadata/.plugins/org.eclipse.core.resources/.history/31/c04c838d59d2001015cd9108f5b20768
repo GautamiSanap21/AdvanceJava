@@ -1,0 +1,12 @@
+package com.demo.dao;
+
+import com.demo.beans.User;
+
+public class LoginDaoImpl implements LoginDao{
+
+	public User authenticateUser(String uname, String pass) {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+}

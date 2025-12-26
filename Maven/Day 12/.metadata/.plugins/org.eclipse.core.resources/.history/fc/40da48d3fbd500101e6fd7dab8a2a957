@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xmlns:context="http://www.springframework.org/schema/context"
+       xsi:schemaLocation="http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd http://www.springframework.org/schema/context
+http://www.springframework.org/schema/context/spring-context.xsd">
+
+<bean id="f1" class="com.demo.beans.Faculty" autowire="bytype">
+<property name="fid" value="001"></property>
+<property name="fname" value="Teacher"></property>
+</bean>
+
+<bean id="addr" class="com.demo.beans.Address">
+<property name="aid" value="100"></property>
+<property name="city" value="Delhi"></property>
+</bean>
+<bean id="add2" class="com.demo.beans.Address">
+<property name="aid" value="200"></property>
+<property name="city" value="Chennai"></property>
+</bean>
+
+<bean id="skill" class="com.demo.beans.Skill">
+<property name="sid" value="120"></property>
+<property name="sname" value="Java"></property>
+<property name="experience" value="0"></property>
+</bean>
+
+<bean id="sk2" class="com.demo.beans.Skill">
+<property name="sid" value="150"></property>
+<property name="sname" value="Spring"></property>
+<property name="experience" value="10"></property>
+</bean>
+
+</beans>

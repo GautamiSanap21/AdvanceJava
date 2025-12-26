@@ -1,0 +1,7 @@
+package com.demo.beans;
+
+public class Department {
+	private int deptid;
+	private String deptname;
+	private String deptloc;
+}

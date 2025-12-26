@@ -1,0 +1,9 @@
+package com.demo.dao;
+
+import com.demo.beans.User;
+
+public interface StudentDAO {
+
+	User validateuser(String uname, String pass);
+
+}

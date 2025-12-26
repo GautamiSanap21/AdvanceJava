@@ -1,0 +1,21 @@
+package com.demo.test;
+import java.util.Scanner;
+public class TestEmployeeManagement {
+
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		int choice = 0;
+		do {
+			switch (choice) {
+			case 1->{
+				
+				
+			}
+			default:
+				throw new IllegalArgumentException("Unexpected value: " + choice);
+			}
+		} while (choice!=5);
+
+	}
+
+}

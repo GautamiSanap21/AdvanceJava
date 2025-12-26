@@ -1,0 +1,29 @@
+package com.demo.test;
+import java.util.Scanner;
+public class TestEmployeeManagement {
+
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		int choice = 0;
+		do {
+			
+			System.out.println("1.Add New Employee");
+			System.out.println("2.Delete New Employee");
+			System.out.println("3.Update New Employee");
+			System.out.println("4.Find Employee By ID");
+			System.out.println("5.Display All");
+			System.out.print("Enter Choice: ");
+			choice = sc.nextInt();
+			switch (choice) {
+			case 1->{
+				status
+				
+			}
+			default->
+				System.out.println("Invalid Choice");
+			}
+		} while (choice!=5);
+
+	}
+
+}

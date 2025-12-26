@@ -1,0 +1,11 @@
+package com.demo.controller;
+
+import org.springframework.stereotype.Controller;
+
+import com.demo.service.StudentService;
+
+@Controller
+public class StudentController {
+	StudentService sservice;
+
+}

@@ -1,0 +1,15 @@
+package com.demo.beans;
+
+import javax.persistence.Entity;
+import javax.persistence.Id;
+import javax.persistence.Table;
+
+@Entity
+@Table
+public class Department {
+	@Id
+	private int deptid;
+	private String deptname;
+	private String deptloc;
+	
+}

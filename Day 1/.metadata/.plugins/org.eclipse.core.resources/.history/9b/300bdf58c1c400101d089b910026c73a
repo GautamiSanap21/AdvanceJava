@@ -1,0 +1,21 @@
+package com.demo.service;
+import java.util.*;
+import com.demo.dao.ProductDAO;
+import com.demo.dao.ProductDaoIMPL;
+
+public class ProductServiceImpl implements ProductService{
+	ProductDAO pdao;
+	
+
+	public ProductServiceImpl() {
+		pdao = new ProductDaoIMPL();
+	}
+
+
+	@Override
+	public boolean addProduct() {
+		Scanner sc = new Scanner(System.in);
+		return false;
+	}
+
+}

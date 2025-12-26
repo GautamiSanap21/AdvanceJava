@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="ISO-8859-1">
+<title>Insert title here</title>
+<style>
+#footer{
+text-align: center;
+margin-top: 100%;
+}
+</style>
+</head>
+<body>
+<p id="footer"> @Copyrights Reserved</p>
+</body>
+</html>

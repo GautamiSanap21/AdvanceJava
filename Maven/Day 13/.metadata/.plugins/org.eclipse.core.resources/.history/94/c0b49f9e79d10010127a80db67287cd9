@@ -1,0 +1,21 @@
+package com.demo.beans;
+
+import java.util.List;
+
+public class Order {
+	private int orderId;
+	private String cName;
+	private List<Product> plist;
+	
+	public Order() {
+		super();
+	}
+	
+	public Order(int orderId, String cName, List<Product> plist) {
+		super();
+		this.orderId = orderId;
+		this.cName = cName;
+		this.plist = plist;
+	}
+	
+}

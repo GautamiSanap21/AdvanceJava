@@ -1,0 +1,36 @@
+package com.demo.test;
+
+import java.util.Scanner;
+public class EmployeeMngmtSystem {
+
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		int choice = 0;
+		do {
+			System.out.println("1.Add new employee\n2.Delete employee by id");
+			System.out.println("3.search employee by id\n4.update sal by id");
+			System.out.println("5.Exit\nEnter choice");
+			choice = sc.nextInt();
+			
+			switch(choice) {
+				case 1->{
+					
+				}
+				case 2->{
+					
+				}
+				case 3->{
+					
+				}
+				case 4->{
+					
+				}
+				case 5->{
+					System.out.println("Thank you for visiting");
+				}
+			}
+		} while (choice != 6);
+
+	}
+
+}

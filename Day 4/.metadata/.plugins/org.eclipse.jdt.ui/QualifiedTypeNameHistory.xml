@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<qualifiedTypeNameHistroy>
+    <fullyQualifiedTypeName name="javax.servlet.http.Cookie"/>
+    <fullyQualifiedTypeName name="javax.servlet.RequestDispatcher"/>
+    <fullyQualifiedTypeName name="javax.servlet.http.HttpServlet"/>
+    <fullyQualifiedTypeName name="javax.servlet.annotation.WebServlet"/>
+    <fullyQualifiedTypeName name="javax.servlet.http.HttpServletRequest"/>
+    <fullyQualifiedTypeName name="javax.servlet.http.HttpServletResponse"/>
+    <fullyQualifiedTypeName name="java.io.PrintWriter"/>
+    <fullyQualifiedTypeName name="com.demo.dao.StudentDao"/>
+    <fullyQualifiedTypeName name="com.demo.service.LoginService"/>
+    <fullyQualifiedTypeName name="com.demo.service.StudentService"/>
+    <fullyQualifiedTypeName name="com.demo.dao.LoginDao"/>
+    <fullyQualifiedTypeName name="com.demo.service.LoginServiceImpl"/>
+    <fullyQualifiedTypeName name="com.demo.dao.LoginDaoImpl"/>
+</qualifiedTypeNameHistroy>

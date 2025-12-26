@@ -1,0 +1,19 @@
+package com.demo.beans;
+
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.beans.factory.annotation.Value;
+import org.springframework.stereotype.Component;
+
+@Component
+public class Product {
+	@Value("${prod.id}")
+	private int pid;
+	@Value("${prod.name}")
+	private String pname;
+	@Value("${prod.qty}")
+	private int qty;
+	@Value("${prod.price}")
+	private double price;
+	@Autowired
+	private Category category;
+}

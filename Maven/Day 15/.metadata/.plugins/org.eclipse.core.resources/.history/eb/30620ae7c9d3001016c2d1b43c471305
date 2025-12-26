@@ -1,0 +1,42 @@
+package com.demo.controller;
+import com.demo.beans.User;
+import javax.servlet.http.HttpSession;
+
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.stereotype.Controller;
+import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.PostMapping;
+import org.springframework.web.bind.annotation.RequestParam;
+import org.springframework.web.servlet.ModelAndView;
+
+import com.demo.service.UserService;
+
+@Controller
+public class UserController {
+	@Autowired
+	UserService sservice;
+	
+	@GetMapping("/")
+	public String homepage() {
+		return "index";
+		
+	}
+	@GetMapping("/login")
+	public String loginpage() {
+		return "login";
+		
+	}
+	@PostMapping("/validateuser")
+	public ModelAndView validateuser(HttpSession session, @RequestParam("uname") String uname, @RequestParam("pass") String pass ) {
+		User u = sservice.validateuser(uname, pass);
+		if(u!=null) {
+			   session.setAttribute("user", u);
+			   return new ModelAndView("redirect:/product/showproduct");
+			   
+			  // return new ModelAndView("showproduct","message","show products");
+		   }else {
+			   return new ModelAndView("loginpage","message","invalid credentials");
+		   }
+	}
+
+}

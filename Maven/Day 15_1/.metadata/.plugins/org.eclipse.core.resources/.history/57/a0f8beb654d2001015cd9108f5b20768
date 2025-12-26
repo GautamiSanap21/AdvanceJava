@@ -1,0 +1,11 @@
+package com.demo.beans;
+
+import java.time.LocalDate;
+
+public class Student {
+	private int studid;
+	private String studname;
+	private LocalDate dob;
+	private int marks;
+	private int courseid;
+}

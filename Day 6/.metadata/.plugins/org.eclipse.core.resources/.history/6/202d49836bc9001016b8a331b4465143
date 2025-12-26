@@ -1,0 +1,23 @@
+<%@ page language="java" contentType="text/html; charset=ISO-8859-1"
+    pageEncoding="ISO-8859-1"%>
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="ISO-8859-1">
+<title>Mini Calculator</title>
+</head>
+<body>
+<%@include file="header.html" %>
+
+<form action="result.jsp">
+Enter Number: <input type="text">
+Enter Number: <input type="text">
+<button type="submit" name="btn" value="add">Add</button>
+<button type="submit" name="btn" value="subtract">Subtract</button>
+<button type="submit" name="btn" value="multiply">Multiply</button>
+<button type="submit" name="btn" value="divide">Division</button>
+</form>
+
+<%@include file="footer.html" %>
+</body>
+</html>

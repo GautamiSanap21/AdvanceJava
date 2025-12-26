@@ -1,0 +1,24 @@
+package com.demo.beans;
+
+import java.time.LocalDate;
+
+public class Product {
+	private int pid;
+	private String pname;
+	private int qty;
+	private double price;
+	private LocalDate ldt;
+	public Product() {
+		super();
+	}
+	public Product(int pid, String pname, int qty, double price, LocalDate ldt) {
+		super();
+		this.pid = pid;
+		this.pname = pname;
+		this.qty = qty;
+		this.price = price;
+		this.ldt = ldt;
+	}
+	
+	
+}

@@ -1,0 +1,28 @@
+package com.demo.test;
+
+import org.hibernate.Session;
+import org.hibernate.SessionFactory;
+import org.hibernate.Transaction;
+import org.hibernate.cfg.Configuration;
+
+import com.demo.beans.Department;
+
+public class TestDeptAndEmp {
+
+	public static void main(String[] args) {
+		SessionFactory sf = new Configuration().configure().buildSessionFactory();
+		Session s = sf.openSession();
+		Transaction tr = s.beginTransaction();
+		
+		Department d1 = new Department(1, "Research", "Pune");
+		Department d2 = new Department(2, "Development", "Pune");
+		
+		
+		tr.commit();
+		s.close();
+		sf.close();
+		
+
+	}
+
+}

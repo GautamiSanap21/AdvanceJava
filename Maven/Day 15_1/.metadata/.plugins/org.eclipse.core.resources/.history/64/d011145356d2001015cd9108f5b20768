@@ -1,0 +1,8 @@
+package com.demo.controller;
+
+public class LoginController {
+
+		public String home() {
+			return "index";
+		}
+}

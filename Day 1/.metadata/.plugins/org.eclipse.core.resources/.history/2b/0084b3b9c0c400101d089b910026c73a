@@ -1,0 +1,35 @@
+package com.demo.test;
+import java.util.Scanner;
+
+import com.demo.service.EmployeeService;
+import com.demo.service.EmployeeServiceImpl;
+public class TestProductManagement {
+
+	public static void main(String[] args) {
+		
+		EmployeeService eservice = new EmployeeServiceImpl();
+		
+		Scanner sc = new Scanner(System.in);
+		int choice = 0;
+		do {
+			
+			System.out.println("1.Add New Product");
+			System.out.println("2.Delete New Employee");
+			System.out.println("3.Update New Employee");
+			System.out.println("4.Find Employee By ID");
+			System.out.println("5.Display All");
+			System.out.print("Enter Choice: ");
+			choice = sc.nextInt();
+			switch (choice) {
+			case 1->{
+				boolean status = 
+				
+			}
+			default->
+				System.out.println("Invalid Choice");
+			}
+		} while (choice!=5);
+
+	}
+
+}

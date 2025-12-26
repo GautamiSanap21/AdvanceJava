@@ -1,0 +1,10 @@
+package com.demo.beans;
+
+@Entity
+@Table
+public class Address {
+	private int AId;
+	private String Pincode;
+	private String City;
+	
+}

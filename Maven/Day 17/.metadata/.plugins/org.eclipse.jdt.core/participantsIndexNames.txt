@@ -1,0 +1,7 @@
+INDEX VERSION 1.132
+C:\Users\IET\Desktop\Maven\Day 17\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\1987279394.index
+\SpringBootMVCCRUD\src\main\java
+C:\Users\IET\Desktop\Maven\Day 17\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\4038647525.index
+\SpringBootMVCProductCrud\src\main\java
+C:\Users\IET\Desktop\Maven\Day 17\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\725703777.index
+\SpringbootMVCProductCrud\src\main\java

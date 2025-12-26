@@ -1,0 +1,67 @@
+package com.demo.dao;
+
+import java.sql.Connection;
+import java.sql.PreparedStatement;
+import java.sql.SQLException;
+
+import com.demo.beans.Product;
+
+public class ProductDaoIMPL implements ProductDAO {
+
+	static Connection conn;
+	static PreparedStatement insertProd;
+	static PreparedStatement deleteProd;
+	static PreparedStatement findProd;
+	static {
+		try {
+			conn = DBUtil.getMyConnection();
+			insertProd = conn.prepareStatement("insert into myproduct values(?,?,?,?,?)");
+			deleteProd = conn.prepareStatement("delete from myproduct where pid=?");
+			findProd = conn.prepareStatement("select * from myproduct where pid=?");
+		} catch (Exception e) {
+			e.printStackTrace();
+		}
+	}
+
+	@Override
+	public boolean save(Product p) {
+		try {
+			insertProd.setInt(1, p.getPid());
+			insertProd.setString(2, p.getPname());
+			insertProd.setInt(3, p.getQty());
+			insertProd.setDouble(4, p.getPrice());
+			insertProd.setDate(5, java.sql.Date.valueOf(p.getLdt()));
+			int n = insertProd.executeUpdate();
+			return n > 0;
+		} catch (Exception e) {
+			e.printStackTrace();
+		}
+		return false;
+	}
+
+	@Override
+	public boolean delete(int id) {
+		try {
+			deleteProd.setInt(1, id);
+			int n = deleteProd.executeUpdate();
+			if (n>0) {
+				return true;
+			}
+			
+		} catch (SQLException e) {
+			e.printStackTrace();
+		}
+		return false;
+	}
+
+	@Override
+	public Product find(int id) {
+		try {
+			
+		} catch (SQLException e) {
+			
+		}
+		return null;
+	}
+
+}

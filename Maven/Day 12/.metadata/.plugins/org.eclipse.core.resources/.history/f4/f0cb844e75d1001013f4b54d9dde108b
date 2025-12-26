@@ -1,0 +1,59 @@
+package com.demo.beans;
+
+public class Faculty {
+	private int  fid;
+	private String fname;
+	private Skill sk1;
+	private Address add2;
+	
+	public Faculty() {
+		super();
+	}
+
+	public Faculty(int fid, String fname, Skill sk1, Address add2) {
+		super();
+		this.fid = fid;
+		this.fname = fname;
+		this.sk1 = sk1;
+		this.add2 = add2;
+	}
+
+	public int getFid() {
+		return fid;
+	}
+
+	public void setFid(int fid) {
+		this.fid = fid;
+	}
+
+	public String getFname() {
+		return fname;
+	}
+
+	public void setFname(String fname) {
+		this.fname = fname;
+	}
+
+	public Skill getSk1() {
+		return sk1;
+	}
+
+	public void setSk1(Skill sk1) {
+		this.sk1 = sk1;
+	}
+
+	public Address getAdd2() {
+		return add2;
+	}
+
+	public void setAdd2(Address add2) {
+		this.add2 = add2;
+	}
+
+	@Override
+	public String toString() {
+		return "Faculty [fid=" + fid + ", fname=" + fname + ", sk1=" + sk1 + ", add2=" + add2 + "]";
+	}
+
+	
+}

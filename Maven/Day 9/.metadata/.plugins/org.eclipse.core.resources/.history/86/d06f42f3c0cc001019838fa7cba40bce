@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<hibernate-mapping>
+	<class name="com.demo.beans.Product" table="prod">
+		<id name="pid" column="product_id" type="int">
+			<generator class="increment" />
+		</id>
+		<property name="pname" column="ProductName" type="string"></property>
+		<property name="qty" column="Quantity" type="int"></property>
+		<property name="price" column="ProductPrice" type="int"></property>
+	</class>
+
+</hibernate-mapping>

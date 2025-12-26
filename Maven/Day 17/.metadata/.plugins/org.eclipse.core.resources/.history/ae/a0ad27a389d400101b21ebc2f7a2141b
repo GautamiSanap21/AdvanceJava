@@ -1,0 +1,14 @@
+package com.demo.SpringBootMVCCRUD.controller;
+
+import org.springframework.stereotype.Controller;
+
+@Controller
+public class HelloController {
+	
+	public String sayHello() {
+		String msg = "Hello from controller";
+		return null;
+		
+	}
+
+}

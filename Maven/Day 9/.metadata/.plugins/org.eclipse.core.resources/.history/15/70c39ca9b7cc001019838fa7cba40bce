@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+
+
+<hibernate-mapping>
+
+	<class name="com.demo.beans.User" table="Users">
+
+		<id name="id" column="ID" type="int">
+			<generator class="native" />
+		</id>
+
+		<property name="fname" column="First_Name" type="string" />
+		<property name="lname" column="Last_Name" type="string" />
+		<property name="email" column="Email" type="string" />
+
+	</class>
+</hibernate-mapping>

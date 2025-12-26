@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xmlns:context="http://www.springframework.org/schema/context"
+       xsi:schemaLocation="http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd http://www.springframework.org/schema/context
+https://www.springframework.org/schema/context/spring-context.xsd">
+
+<!-- calls default constructor of HelloWorld class -->
+<bean id="hw" class="com.demo.beans.HelloWorld">
+</bean>
+
+
+<bean id="add1" class="com.demo.beans.Address">
+<property name="aid" value="01"></property>
+<property name="city" value="Pune"></property>
+<property name="pincode" value="192869"></property>
+</bean>
+
+<bean id="u1" class="com.demo.beans.User">
+    <property name="uid" value="100"></property>
+    <property name="email" value="ggg@gmail.com"></property>
+    <property name="uname" value="Gaurav"></property>
+    <property name="pass" value="gaurav@123"></property>
+    <property name="address" ref="add1"></property>
+</bean>
+
+
+
+<bean id="add2" class="com.demo.beans.Address">
+<constructor-arg index="0" value="02"></constructor-arg>
+<property name="aid" value="02"></property>
+<property name="city" value="Mumbai"></property>
+<property name="pincode" value="293871"></property>
+</bean>
+
+<bean id="u2" class="com.demo.beans.User">
+<constructor-arg index="0" value="200"></constructor-arg>
+<constructor-arg index="1" value="ahg@gmail.com"></constructor-arg>
+<constructor-arg index="2" value="username"></constructor-arg>
+<constructor-arg index="3" value="pass@123"></constructor-arg>
+<constructor-arg index="4" ref="add2"></constructor-arg>
+</bean>
+
+</beans>

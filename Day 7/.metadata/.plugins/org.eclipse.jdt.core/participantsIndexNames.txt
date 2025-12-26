@@ -1,0 +1,5 @@
+INDEX VERSION 1.132
+C:\Users\IET\Desktop\250845920024\Adv JAVA\Day 7\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\2838352734.index
+\CustomTags\src\main\java
+C:\Users\IET\Desktop\250845920024\Adv JAVA\Day 7\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\1819585658.index
+\JSTL\src\main\java

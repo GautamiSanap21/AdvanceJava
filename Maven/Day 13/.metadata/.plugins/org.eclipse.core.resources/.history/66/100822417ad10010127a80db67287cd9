@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xmlns:context="http://www.springframework.org/schema/context"
+       xsi:schemaLocation="http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd http://www.springframework.org/schema/context
+http://www.springframework.org/schema/context/spring-context.xsd">
+
+<bean id="p1" class="com.demo.beans.Product">
+<property name="pid" value="1"></property>
+<property name="pname" value="Earphones"></property>
+<property name="qty" value="12"></property>
+<property name="price" value="999"></property>
+</bean>
+
+<bean id="p2" class="com.demo.beans.Product">
+<property name="pid" value="2"></property>
+<property name="pname" value="Charger"></property>
+<property name="qty" value="1"></property>
+<property name="price" value="1299"></property>
+</bean>
+
+<bean id="p3" class="com.demo.beans.Product">
+<property name="pid" value="3"></property>
+<property name="pname" value="Handset"></property>
+<property name="qty" value="1"></property>
+<property name="price" value="29000"></property>
+</bean>
+
+</beans>

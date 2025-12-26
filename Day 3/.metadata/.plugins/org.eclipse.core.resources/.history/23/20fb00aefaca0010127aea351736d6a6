@@ -1,0 +1,30 @@
+package com.demo.dao;
+
+import java.sql.Connection;
+import java.sql.PreparedStatement;
+import java.sql.SQLException;
+import java.util.List;
+
+import com.demo.beans.Product;
+
+public class ProductDAOImpl implements ProductDAO {
+
+	static Connection conn;
+	static PreparedStatement selectProd;
+	
+	static {
+		conn = DBUtil.getMyConnection();
+		try {
+			selectProd = conn.prepareStatement("select * from product1");
+		} catch (SQLException e) {
+			e.printStackTrace();
+		}
+	}
+	@Override
+	public List<Product> findAllProducts() {
+		List<Product> plist = new ArrayList<>();
+		
+		return null;
+	}
+
+}

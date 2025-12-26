@@ -1,0 +1,13 @@
+package com.demo.congif;
+
+import org.springframework.context.annotation.Configuration;
+import org.springframework.context.support.ResourceBundleMessageSource;
+
+@Configuration
+public class MyConfigurations {
+	public ResourceBundleMessageSource getResourceBundleMessageSource() {
+		ResourceBundleMessageSource rms = new ResourceBundleMessageSource();
+		rms.setBasename("messages");
+		return rms;
+	}
+}

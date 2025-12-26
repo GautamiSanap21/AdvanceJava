@@ -1,0 +1,8 @@
+package com.demo.controller;
+
+public class HelloController {
+	
+	public String sayHello() {
+		return hello;
+	}
+}

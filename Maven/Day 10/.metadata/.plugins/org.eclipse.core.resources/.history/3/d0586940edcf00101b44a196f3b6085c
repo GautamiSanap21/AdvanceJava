@@ -1,0 +1,14 @@
+package com.demo.beans;
+
+import javax.persistence.Entity;
+import javax.persistence.Id;
+import javax.persistence.Table;
+
+@Entity
+@Table
+public class Project {
+	@Id
+	private int pid;
+	private String pname;
+	private int duration;
+}

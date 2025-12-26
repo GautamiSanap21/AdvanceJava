@@ -1,0 +1,31 @@
+<%@ page language="java" contentType="text/html; charset=ISO-8859-1"
+	pageEncoding="ISO-8859-1"%>
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="ISO-8859-1">
+<title>Insert title here</title>
+</head>
+<body>
+	<table>
+		<tr>
+			<th>pid</th>
+			<th>mfgdate</th>
+			<th>pname</th>
+			<th>price</th>
+			<th>qty</th>
+			<th>cid</th>
+		</tr>
+		<c:foreach var="prod" items="${plist}">
+		<tr>
+			<td>${prod.pid}</td>
+			<td>${prod.mfgdate}</td>
+			<td>${prod.pname}</td>
+			<td>${prod.price}</td>
+			<td>${prod.qty}</td>
+			<td>${prod.cid}</td>
+		</tr>
+		</c:foreach>
+	</table>
+</body>
+</html>

@@ -1,0 +1,10 @@
+package com.demo.test;
+
+public class TestPRopertyPlaceholderConfiguration {
+
+	public static void main(String[] args) {
+		
+
+	}
+
+}

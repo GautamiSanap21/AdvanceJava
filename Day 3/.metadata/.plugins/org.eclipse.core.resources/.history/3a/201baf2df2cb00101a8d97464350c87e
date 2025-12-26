@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="ISO-8859-1">
+<title>Insert title here</title>
+</head>
+<body>
+	<form action=showproduct method="post">
+	Product id : <input type="text" name="pid" id="pid"><br>
+	Product name : <input type="text" name="pname" id="pname"><br>
+	Product price : <input type="text" name="price" id="price"><br>
+	Product quantity : <input type="text" name="qty" id="qty"><br>
+	Product expDate : <input type="text" name="expDate" id="expdate"><br>
+	Product cid : <input type="text" name="cid" id="cid"><br>
+	<button type="submit" name="add" id="add">Add new product</button>
+	</form>
+</body>
+</html>

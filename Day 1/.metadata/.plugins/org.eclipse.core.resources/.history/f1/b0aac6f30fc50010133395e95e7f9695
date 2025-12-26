@@ -1,0 +1,15 @@
+package com.demo.dao;
+
+import com.demo.beans.Product;
+
+public interface ProductDAO {
+
+	boolean save(Product p);
+
+	boolean delete(int id);
+
+	Product find(int id);
+
+
+
+}

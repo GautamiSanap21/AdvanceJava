@@ -1,0 +1,5 @@
+package com.demo.SpringbootMVCProductCrud.service;
+
+public interface ProductService {
+
+}

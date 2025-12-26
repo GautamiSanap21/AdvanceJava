@@ -1,0 +1,20 @@
+package com.demo.aop;
+
+import org.aspectj.lang.annotation.After;
+import org.aspectj.lang.annotation.Aspect;
+import org.aspectj.lang.annotation.Before;
+import org.springframework.stereotype.Component;
+
+@Component
+@Aspect
+public class Advice {
+	@Before("execution (* com.demo.beans.U*.m*(..)")
+	public void beforeAdvice() {
+		System.out.println("Before Advice");
+	}
+	
+	@After("execution (* com.demo.beans.U*.m*(..)")
+	public void afterAdvice() {
+		System.out.println("Before Advice");
+	}
+}

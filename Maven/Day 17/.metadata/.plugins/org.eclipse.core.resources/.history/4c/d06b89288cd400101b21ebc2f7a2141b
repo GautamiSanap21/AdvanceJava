@@ -1,0 +1,5 @@
+package com.demo.SpringBootMVCCRUD.dao;
+
+public interface ProductDAO {
+
+}

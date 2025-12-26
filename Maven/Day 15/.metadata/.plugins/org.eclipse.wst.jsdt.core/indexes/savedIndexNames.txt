@@ -1,0 +1,9 @@
+INDEX VERSION 1.4+C:\Users\IET\Desktop\Maven\Day 15\.metadata\.plugins\org.eclipse.wst.jsdt.core\indexes
+1262379612.index
+84793156.index
+463428633.index
+4118097162.index
+2618700538.index
+1827854457.index
+324635282.index
+3884605862.index

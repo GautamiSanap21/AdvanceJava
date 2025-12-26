@@ -1,0 +1,8 @@
+package com.demo.beans;
+
+public class User {
+	private int uid;
+	private String email;
+	private String uname;
+	private String pass;
+}

@@ -1,0 +1,45 @@
+package com.demo.dao;
+
+import java.sql.Connection;
+import java.sql.PreparedStatement;
+import java.sql.ResultSet;
+import java.sql.SQLException;
+import java.util.List;
+import java.util.ArrayList;
+import com.demo.beans.Product;
+
+public class ProductDAOImpl implements ProductDAO {
+
+	static Connection conn;
+	static PreparedStatement selectProd,insertProd;
+	
+	static {
+		conn = DBUtil.getMyConnection();
+		try {
+			selectProd = conn.prepareStatement("select * from product1");
+			insertProd = conn.prepareStatement("insert into Product values(?,?,?,?,?,?)");
+		} catch (SQLException e) {
+			e.printStackTrace();
+		}
+	}
+	@Override
+	public List<Product> findAllProducts() {
+		List<Product> plist = new ArrayList<>();
+		try {
+			ResultSet rs=selectProd.executeQuery();
+			while(rs.next()) {
+				plist.add(new Product(rs.getInt(1),rs.getString(2),rs.getDouble(3),rs.getInt(4),rs.getDate(5).toLocalDate(),rs.getInt(6)));
+			}
+			return plist;
+		} catch (SQLException e) {
+			e.printStackTrace();
+		}
+		return null;
+	}
+	@Override
+	public boolean save(Product p) {
+		// TODO Auto-generated method stub
+		return false;
+	}
+
+}

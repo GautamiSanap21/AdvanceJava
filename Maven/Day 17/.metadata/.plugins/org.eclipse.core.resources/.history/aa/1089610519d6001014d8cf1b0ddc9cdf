@@ -1,0 +1,19 @@
+package com.demo.SpringbootMVCProductCrud.service;
+
+import java.util.List;
+
+import com.demo.SpringbootMVCProductCrud.beans.Product;
+
+public interface ProductService {
+
+	List<Product> getAllProducts();
+
+	Product getById(int pid);
+
+	void updateproduct(Product prod);
+
+	void addnewproduct(Product product);
+
+	void deleteproduct(int pid);
+
+}

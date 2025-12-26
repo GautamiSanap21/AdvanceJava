@@ -1,0 +1,10 @@
+package com.demo.beans;
+
+public class User {
+	private int id;
+	private String fname;
+	private String lname;
+	private String email;
+
+	
+}

@@ -1,0 +1,26 @@
+package com.demo.test;
+
+import javax.transaction.Transaction;
+
+import org.hibernate.Session;
+import org.hibernate.SessionFactory;
+import org.hibernate.cfg.Configuration;
+
+import com.demo.beans.Address;
+import com.demo.beans.Myuser;
+
+public class TestMyuser {
+
+	public static void main(String[] args) {
+		SessionFactory sf = new Configuration().configure().buildSessionFactory();
+		Session session = sf.openSession();
+		Transaction tr=session.beginTransaction();
+		Address a1 = new Address(101,"Gangapur road","Nashik","422013");
+		Myuser u1 = new Myuser(1,"Abc","9876543210",a1);
+		Myuser u2 = new Myuser(2,"Xyz","9111112222",a1);
+		session.save(u1);
+		session.save(u2);
+		tr.commit();
+	}
+
+}

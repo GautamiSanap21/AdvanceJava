@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="ISO-8859-1">
+<title>Insert title here</title>
+<style>
+#form{
+border: 2px solid black;
+margin: 10px;
+padding: 10px;
+text-align: center;
+width: 250px;
+}
+</style>
+</head>
+<body>
+<form action="Calculator.jsp" id="form">
+<input type="text" name="num1" placeholder="Enter Num 1"><br><br>
+<input type="text" name="num2" placeholder="Enter Num 2"><br><br>
+<button type="submit" name="btn" value="add">Add</button>
+<button type="submit" name="btn" value="subtract">Subtract</button>
+<button type="submit" name="btn" value="multiply">Multiply</button>
+<button type="submit" name="btn" value="division">Division</button>
+</form>
+</body>
+</html>

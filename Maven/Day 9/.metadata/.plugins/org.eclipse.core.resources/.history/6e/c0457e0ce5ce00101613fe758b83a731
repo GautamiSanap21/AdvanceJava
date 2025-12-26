@@ -1,0 +1,7 @@
+package com.demo.beans;
+
+public class Address {
+	private String OverAllAddress;
+	private String Pincode;
+	
+}

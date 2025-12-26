@@ -1,0 +1,6 @@
+package com.demo.beans;
+
+public class User {
+	private int uid;
+	private String name;
+}

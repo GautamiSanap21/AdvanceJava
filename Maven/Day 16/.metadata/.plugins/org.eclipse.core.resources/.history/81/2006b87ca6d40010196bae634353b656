@@ -1,0 +1,14 @@
+package com.demo.dao;
+
+public interface ProductDAO {
+
+	List<Product> findAllProducts();
+
+	boolean save(Product p);
+
+	Product findById(int pid);
+
+	boolean modifyProduct(Product p);
+
+	boolean removeById(int pid);
+}

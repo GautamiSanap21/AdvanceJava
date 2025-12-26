@@ -1,0 +1,44 @@
+package com.demo.SpringBootMVCCRUD.service;
+
+import java.util.List;
+import java.util.Optional;
+
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.stereotype.Service;
+
+import com.demo.SpringBootMVCCRUD.beans.Product;
+import com.demo.SpringBootMVCCRUD.dao.ProductDAO;
+
+@Service
+public class ProductServieImpl implements ProductService {
+
+	@Autowired
+	ProductDAO pdao;
+
+	@Override
+	public List<Product> getAllProducts() {
+		return pdao.findAll();
+	}
+
+	@Override
+	public void addnewproduct(Product product) {
+		pdao.save(product);
+		
+	}
+
+	@Override
+	public Product getById(int pid) {
+		Optional<Product> op = pdao.findById(pid);
+		if(op.isPresent()) {
+			return op.get();
+		}
+		return null;
+	}
+
+	@Override
+	public void updateproduct(Product prod) {
+		// TODO Auto-generated method stub
+		
+	}
+	
+}

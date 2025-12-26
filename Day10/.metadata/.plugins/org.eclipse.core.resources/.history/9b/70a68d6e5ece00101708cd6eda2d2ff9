@@ -1,0 +1,9 @@
+package com.demo.beans;
+
+import java.util.Set;
+
+public class Course {
+	private int cid;
+	private String cname;
+	Set<Student> sset; 
+}
